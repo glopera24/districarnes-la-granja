@@ -31,3 +31,8 @@ Si tenías abierta la versión anterior, detén el servidor con `Ctrl + C`, vuel
 - `scripts/scrape-lakota.mjs`: script de extracción.
 
 Las imágenes que no carguen mostrarán el logo como respaldo, nunca una foto genérica de las neveras.
+
+
+## Publicación en Vercel (corrección de imágenes)
+
+Los archivos estáticos están dentro de `public/`: Vite los copia a `dist/` durante `npm run build`. El catálogo se sirve desde `/products.json` y las fotos desde `/assets/catalogo/`.
